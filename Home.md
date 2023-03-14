@@ -1,0 +1,2 @@
+Welcome to the - wiki!
+1|0|3|8|3|u|0|_|a|3|8|3
